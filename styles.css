@@ -1,0 +1,138 @@
+/* GOOGLE FONTS */
+@import url("https://fonts.googleapis.com/css?family=Playfair+Display:900|Raleway:500,700");
+
+/* GLOBAL RESET */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: #fde2e4;     
+  color: #3c1f28;                  
+  line-height: 1.5;
+}
+
+
+body {
+    background-image: url("https://t3.ftcdn.net/jpg/06/68/94/68/360_F_668946848_DeKcBJRVVTPDaDaaq4dzwZeOO1yKXW17.jpg");  
+    background-size: cover;                    
+    background-repeat: no-repeat;
+    background-attachment: fixed;              
+    background-position: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffb3c6;      
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: "Playfair Display", serif;
+  color: #912742;
+  margin: 0;
+}
+
+/* NAVIGATION */
+nav {
+  background-color: #ff8fa3;       
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 600;
+  text-decoration: none;
+  margin: 0 10px;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+/* SUBTITLE */
+h2 {
+  text-align: center;
+  margin-top: 20px;
+  color: #7a1f33;
+  font-size: 1.1rem;
+}
+
+/* TABLE */
+table {
+  width: 95%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+th {
+  background-color: #ffc2d1;      
+  color: #702437;
+  padding: 12px;
+  text-align: left;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #f3ccd5;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+
+a {
+  color: #7a1f33;
+}
+
+
+.button {
+  background-color: #ffb3c6;
+  color: #702437;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-weight: 600;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background-color: #ff8fa3;
+}
+
+
+footer {
+  background-color: #ff8fa3;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  font-size: 0.9rem;
+}
+
+.section-box {
+    width: 70%;
+    margin: 20px auto;  /* centers the box */
+    background: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center; /* centers the text */
+}
